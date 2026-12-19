@@ -1,21 +1,33 @@
-# 💫 About Me:
-College projects in Python, DBMS, and Data Science, along with hands-on practice through internships and mini projects.<br>Beginner to intermediate projects related to Python, Data Science, Machine Learning, and web-based applications.<br>Improving project structure, writing cleaner code, and understanding real-world implementation of  databases.<br>Python basics, DBMS concepts, college projects, and how to start with Data Science as a beginner.<br>I enjoy turning college assignments into real working projects and learning by building, not just reading.<br>
+# Hi, I'm Dhruv Verma 👋
 
+**Data Engineering Fresher** | Python · SQL · ETL Pipelines · Power BI
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dhruv-verma-59b8a62a6) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhruv13122004@gmail.com) 
+📍 Delhi NCR, India — open to remote, hybrid & on-site roles pan-India, willing to relocate
+🎓 BCA, Data Science (2026), SDGI Global University
+🚀 Available for immediate joining — Data Engineer / Data Analyst / Associate Software Engineer roles
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=dhru2233&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=dhru2233&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dhru2233&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## What I've built
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=dhru2233&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- ⚡ Automated Python/SQL ETL pipelines processing **200,000+ records** with data quality checks
+- 📊 Power BI dashboard covering **₹165M revenue and 200,000+ orders**
+- 🔄 Real-time inventory system syncing Firebase Firestore with normalised SQL across **500+ SKUs**
+- 🚀 SQL optimisation cutting data retrieval time by **35%**
 
----
-[![](https://visitcount.itsvg.in/api?id=dhru2233&icon=0&color=0)](https://visitcount.itsvg.in)
+## Tech stack
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Languages:** Python (pandas, NumPy), SQL, JavaScript, HTML, CSS
+**Data Engineering:** ETL/ELT pipelines, REST API ingestion, data validation, data quality checks, data modelling (3NF)
+**Databases:** PostgreSQL, MySQL, Firebase Firestore
+**Tools:** Power BI, Advanced Excel, Git, GitHub, AWS (basics), Vercel
+
+## Currently learning
+
+🟢 Daily commits: SQL mastery → Python for data engineering → ETL patterns → AWS data services
+
+## Connect
+
+- LinkedIn: https://linkedin.com/in/dhruv-verma-59b8a62a6
+- Email: dhruv13122004@gmail.com
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dhru2233&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dhru2233&theme=dark&hide_border=false&layout=compact)
